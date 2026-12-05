@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Casio Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator" id="calculator">
+    <div class="solar-panel">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="brand-row">
+      <span class="brand">CASIO</span>
+      <span class="model">fx-82MS</span>
+    </div>
+
+    <div class="display">
+      <div class="indicators">
+        <span id="ind-s" class="ind">S</span>
+        <span id="ind-a" class="ind">A</span>
+        <span id="ind-m" class="ind">M</span>
+        <span id="ind-shift" class="ind">SHIFT</span>
+        <span id="ind-alpha" class="ind">ALPHA</span>
+        <span id="ind-deg" class="ind active">DEG</span>
+        <span id="ind-rad" class="ind">RAD</span>
+        <span id="ind-gra" class="ind">GRA</span>
+      </div>
+      <div class="expression" id="expression"></div>
+      <div class="result" id="result">0</div>
+    </div>
+
+    <div class="mode-row">
+      <button class="mode-btn" data-action="mode-deg">DEG</button>
+      <button class="mode-btn" data-action="mode-rad">RAD</button>
+      <button class="mode-btn" data-action="mode-gra">GRA</button>
+      <button class="mode-btn" data-action="hist-prev" title="Previous">▲</button>
+      <button class="mode-btn" data-action="hist-next" title="Next">▼</button>
+    </div>
+
+    <div class="keypad">
+      <button class="key fn" data-action="shift">SHIFT</button>
+      <button class="key fn" data-action="alpha">ALPHA</button>
+      <button class="key fn" data-action="mode-toggle">MODE</button>
+      <button class="key fn" data-action="ac">AC</button>
+      <button class="key fn" data-action="del">DEL</button>
+
+      <button class="key sci" data-action="sin" data-shift="sin⁻¹(">sin</button>
+      <button class="key sci" data-action="cos" data-shift="cos⁻¹(">cos</button>
+      <button class="key sci" data-action="tan" data-shift="tan⁻¹(">tan</button>
+      <button class="key sci" data-action="log" data-shift="10^(">log</button>
+      <button class="key sci" data-action="ln" data-shift="e^(">ln</button>
+
+      <button class="key sci" data-action="sqrt" data-shift="cbrt(">√</button>
+      <button class="key sci" data-action="square" data-shift="^3">x²</button>
+      <button class="key sci" data-action="power" data-shift="root(">xʸ</button>
+      <button class="key sci" data-action="lparen" data-shift="%">(</button>
+      <button class="key sci" data-action="rparen" data-shift="nPr">)</button>
+
+      <button class="key num" data-action="7">7</button>
+      <button class="key num" data-action="8">8</button>
+      <button class="key num" data-action="9">9</button>
+      <button class="key op" data-action="del">DEL</button>
+      <button class="key op" data-action="ac">AC</button>
+
+      <button class="key num" data-action="4">4</button>
+      <button class="key num" data-action="5">5</button>
+      <button class="key num" data-action="6">6</button>
+      <button class="key op" data-action="*">×</button>
+      <button class="key op" data-action="/">÷</button>
+
+      <button class="key num" data-action="1">1</button>
+      <button class="key num" data-action="2">2</button>
+      <button class="key num" data-action="3">3</button>
+      <button class="key op" data-action="+">+</button>
+      <button class="key op" data-action="-">−</button>
+
+      <button class="key num" data-action="0">0</button>
+      <button class="key num" data-action=".">.</button>
+      <button class="key num" data-action="pi" data-shift="e">π</button>
+      <button class="key op" data-action="ans">Ans</button>
+      <button class="key eq" data-action="=">=</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
